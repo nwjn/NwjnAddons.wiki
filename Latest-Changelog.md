@@ -1,13 +1,13 @@
 # §6-§8v1.0.0§6-§r
-- §aAmaterasu Settings GUI
-- §aBetter Kuudra
-- §aPerformance
-- §aHypixelModAPI for party packets
+- §aAmaterasu for Settings GUI
+- §aAll around performance
+- §aNew Core @DocilElm
+- §aAdded blacklist, leader check, and stats to PartyCommands
+- §aImgur fixes @Stuffy
+- §aRend Damage @8joh
 
 - §eChanged mana enchant calc to be more efficient
-- §eOrganized and refactored code
-- §eReinstated some party commands and features
 - §eFixed player highlight
+- §eRemade many utilities @DocilElm
 
-- §cRemoved some features that took up unncessary space
-- §cRemoved axios and PogData
+- §cRemoved unused features and data
