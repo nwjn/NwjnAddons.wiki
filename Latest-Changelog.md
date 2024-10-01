@@ -1,4 +1,4 @@
-# §6-§8v1.0.0§6-§r
+# §8[§cv1.0.086]§r
 - §aAmaterasu for Settings GUI
 - §aAll around performance
 - §aNew Core @DocilElm
