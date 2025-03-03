@@ -1,11 +1,13 @@
 # [v1.0.0 Soon]
 ```diff
 General:
-+ Amaterasu as Settings GUI
++ Amaterasu as Settings GUI w/ Elementa & DocGuiLib
 + Feature management
 + Overlay Editing
 + Frustum and Rendering optimizations
 + Blacklisting methods
+- Function and Feature bloat
+- Axios & Vigilance Dependencies/memory leaks
 ```
 
 ```diff
@@ -27,7 +29,6 @@ Features:
 - Boss and Visitor chat cleaners
 - Trophy Fishing tracker
 - Treecap timer
-- 
 ```
 
 - §aRend Damage @8joh
