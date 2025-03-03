@@ -15,6 +15,19 @@ Features:
 + Remove Extra Entity Spawns
 + Cull Entity Updates outside Frustum
 + Mob highlight is no longer case-sensitive
++ Gummy Display shows everywhere and goes over 1 hour
++ !help Party Command
++ TODO: Ballista Pile progress shows higher
++ TODO: Armor Enchant Display shows buffs gained by Legion/Bobbin/Refrig & mana enchants
++ TODO: Dynamic Widgets
+- Matcho and Keeper Highlight (Use Player/Mob highlighters)
+- Agro and Totem Circle
+- Flare/Champion Display
+- Mineshaft Pity Display
+- Boss and Visitor chat cleaners
+- Trophy Fishing tracker
+- Treecap timer
+- 
 ```
 
 - §aRend Damage @8joh
