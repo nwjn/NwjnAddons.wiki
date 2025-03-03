@@ -1,13 +1,20 @@
-# §8§l[§c§lv1.0.0§8§l]§r
-- §aAmaterasu for Settings GUI
-- §aAll around performance
-- §aNew Core @DocilElm
-- §aAdded blacklist, leader check, and stats to PartyCommands
-- §aImgur fixes @Stuffy
+# [v1.0.0 Soon]
++ Amaterasu as Settings GUI
++ Feature management
++ Overlay Editing
++ Frustum and Rendering optimizations
++ Blacklisting methods
+
+Features:
+    + Encrypt and Decrypt links
+    + Remove Names of Dead Mobs
+    + Remove Extra Entity Spawns
+    + Cull Entity Updates outside Frustum
+    = Mob highlight is no longer case-sensitive
+
 - §aRend Damage @8joh
 
 - §eChanged mana enchant calc to be more efficient
 - §eFixed player highlight
-- §eRemade many utilities @DocilElm
 
 - §cRemoved unused features and data
