@@ -17,7 +17,7 @@ Features:
 + Remove Extra Entity Spawns
 + Cull Entity Updates outside Frustum
 + Mob highlight is no longer case-sensitive
-+ Gummy Display shows everywhere and goes over 1 hour
++ TODO: Gummy Display shows everywhere and goes over 1 hour
 + !help Party Command
 + TODO: Ballista Pile progress shows higher
 + TODO: Armor Enchant Display shows buffs gained by Legion/Bobbin/Refrig & mana enchants
