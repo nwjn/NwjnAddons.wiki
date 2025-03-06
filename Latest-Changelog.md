@@ -15,7 +15,6 @@ Features:
 + Encrypt and Decrypt links
 + Remove Names of Dead Mobs
 + Remove Extra Entity Spawns
-+ Cull Entity Updates outside Frustum
 + Mob highlight is no longer case-sensitive
 + TODO: Gummy Display shows everywhere and goes over 1 hour
 + !help Party Command
@@ -35,5 +34,3 @@ Features:
 
 - §eChanged mana enchant calc to be more efficient
 - §eFixed player highlight
-
-- §cRemoved unused features and data
